@@ -1,0 +1,14 @@
+src/components/ModernCalendar.tsx(2,1): error TS6192: All imports in import declaration are unused.
+src/components/PlanningCalendar.tsx(1,1): error TS6192: All imports in import declaration are unused.
+src/components/PlanningCalendar.tsx(9,60): error TS6198: All destructured elements are unused.
+src/data/registryData.ts(1,1): error TS6133: 'React' is declared but its value is never read.
+src/pages/FleetPlanning.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/pages/FleetPlanning.tsx(4,3): error TS6133: 'Box' is declared but its value is never read.
+src/pages/FleetPlanning.tsx(6,3): error TS6133: 'RotateCcw' is declared but its value is never read.
+src/pages/FleetPlanning.tsx(10,3): error TS6133: 'ChevronLeft' is declared but its value is never read.
+src/pages/FleetPlanning.tsx(11,3): error TS6133: 'ChevronRight' is declared but its value is never read.
+src/pages/FleetPlanning.tsx(16,1): error TS6133: 'FilterDropdown' is declared but its value is never read.
+src/pages/FleetPlanning.tsx(19,1): error TS6133: 'Tabs' is declared but its value is never read.
+src/pages/FleetPlanning.tsx(21,24): error TS6133: 'assetPlans' is declared but its value is never read.
+src/pages/FleetPlanning.tsx(223,9): error TS6133: 'assetColumns' is declared but its value is never read.
+src/pages/Settings.tsx(1,8): error TS6133: 'React' is declared but its value is never read.

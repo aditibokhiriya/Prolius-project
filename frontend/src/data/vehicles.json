@@ -1,0 +1,167 @@
+[
+  {
+    "registration": "EJ74VAY",
+    "region": "West Thurrock",
+    "type": "Man Rigid",
+    "category": "HGV",
+    "subCategory": "None",
+    "manufacturer": "MAN",
+    "model": "Rigid - TGM",
+    "status": "Roadworthy (with defects)",
+    "checkedToday": "No"
+  },
+  {
+    "registration": "EU15ZPT",
+    "region": "West Thurrock",
+    "type": "man unit",
+    "category": "HGV",
+    "subCategory": "HGV",
+    "manufacturer": "MAN",
+    "model": "TGX",
+    "status": "VOR (178 days)",
+    "checkedToday": "No"
+  },
+  {
+    "registration": "FX68BXJ",
+    "region": "West Thurrock",
+    "type": "man unit",
+    "category": "HGV",
+    "subCategory": "HGV",
+    "manufacturer": "MAN",
+    "model": "TGX",
+    "status": "Roadworthy (with defects)",
+    "checkedToday": "No"
+  },
+  {
+    "registration": "EX60BXM",
+    "region": "West Thurrock",
+    "type": "man unit",
+    "category": "HGV",
+    "subCategory": "HGV",
+    "manufacturer": "MAN",
+    "model": "TGX",
+    "status": "Roadworthy",
+    "checkedToday": "No"
+  },
+  {
+    "registration": "EX68BXO",
+    "region": "West Thurrock",
+    "type": "man unit",
+    "category": "HGV",
+    "subCategory": "HGV",
+    "manufacturer": "MAN",
+    "model": "TGX",
+    "status": "Roadworthy (with defects)",
+    "checkedToday": "No"
+  },
+  {
+    "registration": "FX68BXR",
+    "region": "West Thurrock",
+    "type": "man unit",
+    "category": "HGV",
+    "subCategory": "HGV",
+    "manufacturer": "MAN",
+    "model": "TGX",
+    "status": "VOR (51 days)",
+    "checkedToday": "No"
+  },
+  {
+    "registration": "EY16FHV",
+    "region": "Widnes",
+    "type": "Man Rigid",
+    "category": "HGV",
+    "subCategory": "None",
+    "manufacturer": "MAN",
+    "model": "Rigid - TGM",
+    "status": "Roadworthy (with defects)",
+    "checkedToday": "No"
+  },
+  {
+    "registration": "EY66MZP",
+    "region": "West Thurrock",
+    "type": "Man Rigid",
+    "category": "HGV",
+    "subCategory": "None",
+    "manufacturer": "MAN",
+    "model": "Rigid - TGM",
+    "status": "Roadworthy (with defects)",
+    "checkedToday": "No"
+  },
+  {
+    "registration": "FY66MZT",
+    "region": "West Thurrock",
+    "type": "Man Rigid",
+    "category": "HGV",
+    "subCategory": "None",
+    "manufacturer": "MAN",
+    "model": "Rigid - TGM",
+    "status": "Roadworthy (with defects)",
+    "checkedToday": "No"
+  },
+  {
+    "registration": "GZ74VAY",
+    "region": "London",
+    "type": "Box Van",
+    "category": "Van",
+    "subCategory": "None",
+    "manufacturer": "Ford",
+    "model": "Transit",
+    "status": "Roadworthy",
+    "checkedToday": "Yes"
+  },
+  {
+    "registration": "HX15ZPT",
+    "region": "Manchester",
+    "type": "Flatbed",
+    "category": "Truck",
+    "subCategory": "None",
+    "manufacturer": "Iveco",
+    "model": "Eurocargo",
+    "status": "VOR (12 days)",
+    "checkedToday": "No"
+  },
+  {
+    "registration": "JX68BXJ",
+    "region": "Birmingham",
+    "type": "Tipper",
+    "category": "HGV",
+    "subCategory": "None",
+    "manufacturer": "Scania",
+    "model": "P-Series",
+    "status": "Roadworthy",
+    "checkedToday": "Yes"
+  },
+  {
+    "registration": "KX60BXM",
+    "region": "Leeds",
+    "type": "Unit",
+    "category": "HGV",
+    "subCategory": "None",
+    "manufacturer": "DAF",
+    "model": "XF",
+    "status": "Roadworthy (with defects)",
+    "checkedToday": "No"
+  },
+  {
+    "registration": "LX68BXO",
+    "region": "Bristol",
+    "type": "Curtain",
+    "category": "HGV",
+    "subCategory": "None",
+    "manufacturer": "Volvo",
+    "model": "FH",
+    "status": "VOR (3 days)",
+    "checkedToday": "No"
+  },
+  {
+    "registration": "MX68BXR",
+    "region": "Glasgow",
+    "type": "Rigid",
+    "category": "HGV",
+    "subCategory": "None",
+    "manufacturer": "Mercedes",
+    "model": "Actros",
+    "status": "Roadworthy",
+    "checkedToday": "Yes"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "1",
+    "dfId": "DF-1001",
+    "asset": "Toyota Forklift (FL-08)",
+    "description": "Hydraulic leak on main lift cylinder",
+    "reporter": "John Smith",
+    "date": "2026-03-15",
+    "priority": "High",
+    "status": "Reported"
+  },
+  {
+    "id": "2",
+    "dfId": "DF-1002",
+    "asset": "Linde Reach Truck (RT-04)",
+    "description": "Left steering motor cutting out intermittently",
+    "reporter": "Sarah Wilson",
+    "date": "2026-03-14",
+    "priority": "Medium",
+    "status": "Acknowledged"
+  },
+  {
+    "id": "3",
+    "dfId": "DF-1003",
+    "asset": "Crown Pallet Jack (PJ-12)",
+    "description": "Load wheels flat spotted, causing vibration",
+    "reporter": "Mike Johnson",
+    "date": "2026-03-14",
+    "priority": "Low",
+    "status": "Resolved"
+  },
+  {
+    "id": "4",
+    "dfId": "DF-1004",
+    "asset": "CAT Counterbalance (CB-02)",
+    "description": "Seat safety switch faulty",
+    "reporter": "Robert Brown",
+    "date": "2026-03-13",
+    "priority": "High",
+    "status": "Reported"
+  },
+  {
+    "id": "5",
+    "dfId": "DF-1005",
+    "asset": "Bobcat Telehandler (TH-01)",
+    "description": "Reverse alarm not sounding",
+    "reporter": "Emily Davis",
+    "date": "2026-03-13",
+    "priority": "Medium",
+    "status": "Acknowledged"
+  },
+  {
+    "id": "6",
+    "dfId": "DF-1006",
+    "asset": "JCB Skid Steer (SS-05)",
+    "description": "Engine oil pressure light flickering",
+    "reporter": "David Miller",
+    "date": "2026-03-12",
+    "priority": "High",
+    "status": "Reported"
+  },
+  {
+    "id": "7",
+    "dfId": "DF-1007",
+    "asset": "Toyota Forklift (FL-09)",
+    "description": "Mast bearing making grinding noise",
+    "reporter": "James Wilson",
+    "date": "2026-03-12",
+    "priority": "Medium",
+    "status": "Resolved"
+  },
+  {
+    "id": "8",
+    "dfId": "DF-1008",
+    "asset": "Hyster VNA (VN-01)",
+    "description": "Battery connector pins charred",
+    "reporter": "Sarah Wilson",
+    "date": "2026-03-11",
+    "priority": "High",
+    "status": "Acknowledged"
+  },
+  {
+    "id": "9",
+    "dfId": "DF-1009",
+    "asset": "Crown Pallet Jack (PJ-11)",
+    "description": "Tiller arm handle cracked",
+    "reporter": "John Smith",
+    "date": "2026-03-11",
+    "priority": "Low",
+    "status": "Resolved"
+  },
+  {
+    "id": "10",
+    "dfId": "DF-1010",
+    "asset": "Komatsu Forklift (FL-15)",
+    "description": "Brake pedal feel soft/spongy",
+    "reporter": "Mike Johnson",
+    "date": "2026-03-10",
+    "priority": "High",
+    "status": "Reported"
+  },
+  {
+    "id": "11",
+    "dfId": "DF-1011",
+    "asset": "Linde Reach Truck (RT-05)",
+    "description": "Forward/Reverse lever loose",
+    "reporter": "Emily Davis",
+    "date": "2026-03-10",
+    "priority": "Medium",
+    "status": "Acknowledged"
+  },
+  {
+    "id": "12",
+    "dfId": "DF-1012",
+    "asset": "CAT Counterbalance (CB-03)",
+    "description": "Overhead guard light smashed",
+    "reporter": "Robert Brown",
+    "date": "2026-03-09",
+    "priority": "Low",
+    "status": "Resolved"
+  },
+  {
+    "id": "13",
+    "dfId": "DF-1013",
+    "asset": "Toyota Forklift (FL-07)",
+    "description": "Horn not working",
+    "reporter": "David Miller",
+    "date": "2026-03-09",
+    "priority": "Medium",
+    "status": "Reported"
+  },
+  {
+    "id": "14",
+    "dfId": "DF-1014",
+    "asset": "JCB Skid Steer (SS-04)",
+    "description": "Bucket tilt cylinder leaking",
+    "reporter": "James Wilson",
+    "date": "2026-03-08",
+    "priority": "High",
+    "status": "Acknowledged"
+  },
+  {
+    "id": "15",
+    "dfId": "DF-1015",
+    "asset": "Bobcat Telehandler (TH-02)",
+    "description": "Windshield wiper motor failed",
+    "reporter": "John Smith",
+    "date": "2026-03-08",
+    "priority": "Low",
+    "status": "Resolved"
+  }
+]

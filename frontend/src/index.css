@@ -1,0 +1,323 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Kill browser black focus outline globally ── */
+*, *:focus, *:focus-visible {
+  outline: none !important;
+}
+input:focus, select:focus, textarea:focus, button:focus {
+  outline: none !important;
+  box-shadow: none;
+}
+
+:root {
+  --background: 210 40% 98%;
+  --foreground: 222 47% 11%;
+  --muted: 214 32% 91%;
+  --accent: 243 75% 59%;
+  --primary: 243 75% 59%;
+  --border: 214 32% 91%;
+  --card-bg: 0 0% 100%;
+  
+  /* Dynamic Brand Tokens */
+  --primary-brand: #1e3a5f;
+  --primary-brand-soft: rgba(30, 58, 95, 0.1);
+  
+  /* Glassmorphism Tokens */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.4);
+  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Global Reset & Typography */
+* {
+  border-color: #e2e8f0;
+}
+
+/* Fix white line between modal header and body.
+   The global border-color rule creates a visible 1px line on flex containers
+   that wrap a colored header + white/grey body. */
+.max-h-\[88vh\],
+.max-h-\[90vh\] {
+  border-color: transparent !important;
+  border: none !important;
+}
+
+/* Remove browser default black focus outline everywhere */
+*:focus,
+*:focus-visible,
+*:focus-within {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+select:focus,
+select:focus-visible,
+input:focus,
+input:focus-visible,
+textarea:focus,
+textarea:focus-visible,
+button:focus,
+button:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+  border-color: #2563eb !important; /* blue-600 */
+}
+
+/* Hide native browser calendar/date picker icon */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  display: none !important;
+  -webkit-appearance: none;
+}
+input[type="date"] {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+/* Glassmorphism Utility */
+.glass-effect {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+/* Redesigned Table Styles - Light & Clean like reference website */
+.standard-table-container {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  border: 1px solid #d1d5db;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.standard-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.standard-table-header {
+  padding: 0.6rem 0.875rem;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 500;
+  color: #1e293b;
+  background-color: #f9fafb;
+  border-bottom: 1px solid #d1d5db;
+  border-right: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.standard-table-header:last-child {
+  border-right: 0;
+}
+
+.standard-table-cell {
+  padding: 0.55rem 0.875rem;
+  font-size: 11px;
+  font-weight: 400;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+  border-right: 1px solid #e5e7eb;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+}
+
+.standard-table-cell:last-child {
+  border-right: 0;
+}
+.standard-table-row {
+  background-color: #ffffff;
+  transition: background-color 0.1s ease;
+}
+
+.standard-table-row:hover {
+  background-color: #f0f7ff !important;
+  cursor: pointer;
+}
+
+.standard-table-row-alt {
+  background-color: #f9fafb;
+}
+
+.standard-table-row-alt:hover {
+  background-color: #f0f7ff !important;
+  cursor: pointer;
+}
+
+/* Vehicle detail tab tables — proper borders */
+.vd-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.vd-table thead tr {
+  background-color: #f9fafb;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.vd-table thead th {
+  padding: 0.75rem 1.25rem;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 400;
+  color: #475569;
+  white-space: nowrap;
+  border-right: 1px solid #e5e7eb;
+}
+
+.vd-table thead th:last-child {
+  border-right: 0;
+}
+
+.vd-table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  transition: background-color 0.1s;
+}
+
+.vd-table tbody tr:hover {
+  background-color: #eff6ff;
+}
+
+.vd-table tbody td {
+  padding: 0.75rem 1.25rem;
+  font-size: 13px;
+  font-weight: 400;
+  color: #374151;
+  border-right: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.vd-table tbody td:last-child {
+  border-right: 0;
+}
+
+/* Status Badges */
+.status-pill {
+  @apply px-2 py-0.5 rounded text-[10px] font-medium uppercase tracking-wider border;
+}
+
+/* Animated Card Utility - More Compact & Modern */
+.animate-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 1rem !important;
+}
+
+.animate-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px -5px rgba(0, 0, 0, 0.1), 0 8px 8px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* ── Detail Page Consistency Styles ── */
+
+/* Card section heading — light blue background */
+.detail-card-heading {
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid #dbeafe;
+  background-color: #eff6ff; /* blue-50 */
+}
+.detail-card-heading h2,
+.detail-card-heading h3 {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #1d4ed8; /* blue-700 */
+}
+
+/* Detail row — label and value share the same color */
+.detail-row {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #f1f5f9;
+  transition: background-color 0.15s;
+}
+.detail-row:last-child { border-bottom: none; }
+.detail-row:hover { background-color: rgba(238, 242, 255, 0.25); }
+
+/* Label: slightly larger, same color as value */
+.detail-row-label {
+  width: 200px;
+  flex-shrink: 0;
+  padding: 0.625rem 1rem;
+  font-size: 12px;
+  font-weight: 500;
+  color: #475569; /* slate-600 */
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+/* Value: slightly smaller, same color family */
+.detail-row-value {
+  flex: 1;
+  padding: 0.625rem 1rem;
+  font-size: 11px;
+  font-weight: 400;
+  color: #475569; /* slate-600 — same as label */
+}
+
+/* Soft Background Utilities */
+.bg-soft-blue { background-color: #f0f7ff; }
+.bg-soft-indigo { background-color: #f5f3ff; }
+.bg-soft-purple { background-color: #faf5ff; }
+.bg-soft-green { background-color: #f0fdf4; }
+.bg-soft-red { background-color: #fef2f2; }
+.bg-soft-orange { background-color: #fffaf0; }
+
+.border-soft-blue { border-color: #dbeafe; }
+.border-soft-indigo { border-color: #e0e7ff; }
+.border-soft-purple { border-color: #f3e8ff; }
+.border-soft-green { border-color: #dcfce7; }
+.border-soft-red { border-color: #fee2e2; }
+.border-soft-orange { border-color: #ffedd5; }
+
+
+
+
+/* Hide scrollbar utility */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
